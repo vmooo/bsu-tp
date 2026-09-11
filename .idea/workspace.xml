@@ -7,41 +7,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Add author and version">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Add description to Javadoc">
+      <change afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/allclasses-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/allclasses-index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/allpackages-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/allpackages-index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/help-doc.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/help-doc.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-1.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-1.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-10.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-10.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-11.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-11.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-12.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-12.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-13.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-13.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-14.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-14.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-15.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-15.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-16.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-16.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-17.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-17.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-2.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-2.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-3.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-3.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-4.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-4.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-5.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-5.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-6.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-6.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-7.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-7.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-8.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-8.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-9.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-9.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/member-search-index.js" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/member-search-index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Main.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Main.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.SortField.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.SortField.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/PaimentCollection.PaimentIterator.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/PaimentCollection.PaimentIterator.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/PaimentCollection.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/PaimentCollection.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/package-summary.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/package-summary.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/package-tree.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/package-tree.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1_doc/overview-tree.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/overview-tree.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_5/src/main/java/org/example/Paiment.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/main/java/org/example/Paiment.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_5/src/main/java/org/example/PaimentCollection.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/main/java/org/example/PaimentCollection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task_5/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,6 +21,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="JUnit5 Test Class" />
       </list>
     </option>
   </component>
@@ -82,16 +52,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;/Users/miholapivan/Documents/projects/java/bsu-tp/Task_5/src/main/java/org/example/Main.java&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "JUnit.PaimentTest.executor": "Run",
+    "JUnit.PaimentTest.getHireDate.executor": "Debug",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "/Users/miholapivan/Documents/projects/java/bsu-tp/Task_5/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="unitTests" />
+    </key>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -165,7 +150,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789135217351</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="task_1: Add description to Javadoc">
+      <option name="closed" value="true" />
+      <created>1789136223453</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1789136223453</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -177,6 +170,7 @@
     <MESSAGE value="task_1: Generate Javadoc" />
     <MESSAGE value="task_1: Fix Javadoc comments" />
     <MESSAGE value="task_1: Add author and version" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_1: Add author and version" />
+    <MESSAGE value="task_1: Add description to Javadoc" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_1: Add description to Javadoc" />
   </component>
 </project>
