@@ -25,33 +25,93 @@ public class Paiment implements Comparable<Paiment> {
 
     /**
      * Fields that can be used for sorting with {@link #comparator(SortField)}.
+     * <p>
+     * Each constant carries a human-readable display name that can be used
+     * in user interfaces or logs.
+     *
+     * @author Ivan Mikholap
+     * @version 1.0
      */
     public enum SortField {
+
         /** Sort by hire date. */
-        HIRE_DATE,
+        HIRE_DATE("Hire date"),
+
         /** Sort by salary. */
-        SALARY,
+        SALARY("Salary"),
+
         /** Sort by number of working days in the period. */
-        WORKING_DAYS,
+        WORKING_DAYS("Working days"),
+
         /** Sort by number of days actually worked. */
-        WORKED_DAYS,
+        WORKED_DAYS("Worked days"),
+
         /** Sort by premium percentage. */
-        PREMIUM_PERCENT,
+        PREMIUM_PERCENT("Premium percent"),
+
         /** Sort by deductions percentage. */
-        DEDUCTIONS_PERCENT,
+        DEDUCTIONS_PERCENT("Deductions percent"),
+
         /** Sort by accrued amount. */
-        ACCRUED_AMOUNT,
+        ACCRUED_AMOUNT("Accrued amount"),
+
         /** Sort by withheld amount. */
-        WITHHELD_AMOUNT
+        WITHHELD_AMOUNT("Withheld amount");
+
+        /** Human-readable name of the sort field. */
+        private final String displayName;
+
+        /**
+         * Constructs a {@code SortField} with the specified human-readable name.
+         *
+         * @param displayName the display name of the sort field; must not be {@code null}
+         */
+        SortField(String displayName) {
+            this.displayName = displayName;
+        }
+
+        /**
+         * Returns the human-readable name of this sort field.
+         *
+         * @return the display name, never {@code null}
+         */
+        public String getDisplayName() {
+            return displayName;
+        }
+
+        /**
+         * Returns the display name of this sort field.
+         *
+         * @return the display name, never {@code null}
+         */
+        @Override
+        public String toString() {
+            return displayName;
+        }
     }
 
+    /** The date when the employee was hired. */
     private Date hireDate;
+
+    /** The base monthly salary of the employee. */
     private BigDecimal salary;
+
+    /** Number of working days in the pay period. */
     private int workingDays;
+
+    /** Number of days actually worked by the employee. */
     private int workedDays;
+
+    /** Premium percentage applied to the base pay (e.g. 10 for 10%). */
     private BigDecimal premiumPercent;
+
+    /** Deductions percentage applied to the accrued amount (e.g. 13 for 13%). */
     private BigDecimal deductionsPercent;
+
+    /** Calculated accrued amount (base pay plus premium). */
     private BigDecimal accruedAmount;
+
+    /** Calculated withheld amount (deductions from the accrued amount). */
     private BigDecimal withheldAmount;
 
     /**

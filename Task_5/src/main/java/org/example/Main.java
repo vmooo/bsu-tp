@@ -25,6 +25,12 @@ import java.util.*;
  * @version 1.0
  */
 public class Main {
+
+    /**
+     * Test method
+     * {@code TestFromString()} of class{@code Paiment}
+     * @throws ParseException
+     */
      public static void TestFromString() throws ParseException {
          SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
 
@@ -77,6 +83,11 @@ public class Main {
          }
      }
 
+    /**
+     * Test class Paiment
+     * @param args
+     * @throws ParseException
+     */
     public static void main(String[] args) throws ParseException {
 
         Date date = new Date(2000, 20, 2);

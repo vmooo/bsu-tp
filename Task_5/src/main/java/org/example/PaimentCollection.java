@@ -15,7 +15,20 @@ import java.util.NoSuchElementException;
  */
 public class PaimentCollection implements Iterable<Paiment> {
 
+    /**
+     * Internal array that stores the elements of this collection.
+     * <p>
+     * Grows automatically when the number of stored elements reaches
+     * its current capacity. Unused slots are {@code null}.
+     */
     private Paiment[] items;
+
+    /**
+     * Number of elements currently stored in this collection.
+     * <p>
+     * Always in the range {@code 0..items.length}. Elements at indices
+     * {@code >= size} are unused and typically {@code null}.
+     */
     private int size;
 
     /**

@@ -7,7 +7,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Fix Javadoc comments">
+    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Add author and version">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/allclasses-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/allclasses-index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/allpackages-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/allpackages-index.html" afterDir="false" />
@@ -30,6 +31,7 @@
       <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-8.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-8.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/index-files/index-9.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index-files/index-9.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task1_doc/member-search-index.js" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/member-search-index.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Main.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Main.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.SortField.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.SortField.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/Paiment.html" afterDir="false" />
@@ -38,6 +40,8 @@
       <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/package-summary.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/package-summary.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/org/example/package-tree.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/org/example/package-tree.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Task1_doc/overview-tree.html" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_doc/overview-tree.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task_5/src/main/java/org/example/Paiment.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/main/java/org/example/Paiment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task_5/src/main/java/org/example/PaimentCollection.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/main/java/org/example/PaimentCollection.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -153,7 +157,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789129930184</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="task_1: Add author and version">
+      <option name="closed" value="true" />
+      <created>1789135217351</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1789135217351</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -164,6 +176,7 @@
     <MESSAGE value="task_5: add Javadoc comments" />
     <MESSAGE value="task_1: Generate Javadoc" />
     <MESSAGE value="task_1: Fix Javadoc comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_1: Fix Javadoc comments" />
+    <MESSAGE value="task_1: Add author and version" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_1: Add author and version" />
   </component>
 </project>
