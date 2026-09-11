@@ -18,7 +18,7 @@ import java.text.SimpleDateFormat;
  * deductions percent (in that order). Additional orderings are available
  * through the {@link #comparator(SortField)} factory methods.
  *
- * @author example
+ * @author Ivan Mikholap
  * @version 1.0
  */
 public class Paiment implements Comparable<Paiment> {

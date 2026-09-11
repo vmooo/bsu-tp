@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AnalysisUIOptions">
+    <option name="SCOPE_TYPE" value="4" />
+  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_5: add Javadoc comments">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Generate Javadoc">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -105,7 +108,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789129248944</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="task_1: Generate Javadoc">
+      <option name="closed" value="true" />
+      <created>1789129585161</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1789129585161</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -114,6 +125,7 @@
     <MESSAGE value="task_5: implement constructor and toString(), test it in Main.java" />
     <MESSAGE value="task_5: add Comparable, Iterable" />
     <MESSAGE value="task_5: add Javadoc comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_5: add Javadoc comments" />
+    <MESSAGE value="task_1: Generate Javadoc" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_1: Generate Javadoc" />
   </component>
 </project>

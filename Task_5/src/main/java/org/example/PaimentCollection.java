@@ -10,7 +10,7 @@ import java.util.NoSuchElementException;
  * and explicit iteration via {@link #iterator()}. The iterator supports
  * element removal through {@link Iterator#remove()}.
  *
- * @author example
+ * @author Ivan Mikholap
  * @version 1.0
  */
 public class PaimentCollection implements Iterable<Paiment> {

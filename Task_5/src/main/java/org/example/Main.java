@@ -21,7 +21,7 @@ import java.util.*;
  *         {@link Paiment#toString()} and {@link Paiment#fromString(String)}.</li>
  * </ul>
  *
- * @author example
+ * @author Mikholap Ivan
  * @version 1.0
  */
 public class Main {
