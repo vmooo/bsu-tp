@@ -5,6 +5,25 @@ import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.*;
 
+/**
+ * Demonstrates the capabilities of the {@link Paiment} and
+ * {@link PaimentCollection} classes.
+ * <p>
+ * The class contains a set of example scenarios covering:
+ * <ul>
+ *     <li>creating {@link Paiment} instances and calculating accrued,
+ *         withheld and net amounts;</li>
+ *     <li>natural sorting via {@link Comparable};</li>
+ *     <li>custom sorting via {@link Paiment#comparator(Paiment.SortField)}
+ *         and {@link Paiment#comparator(Paiment.SortField, boolean)};</li>
+ *     <li>iterating over a {@link PaimentCollection};</li>
+ *     <li>serializing and deserializing a {@code Paiment} using
+ *         {@link Paiment#toString()} and {@link Paiment#fromString(String)}.</li>
+ * </ul>
+ *
+ * @author example
+ * @version 1.0
+ */
 public class Main {
      public static void TestFromString() throws ParseException {
          SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
