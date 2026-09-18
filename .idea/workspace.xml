@@ -7,10 +7,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_1: Add description to Javadoc">
-      <change afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" afterDir="false" />
+    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_2: Add PaimentTest task">
+      <change afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentCollectionTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_5/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +55,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "JUnit.PaimentCollectionTest.executor": "Run",
     "JUnit.PaimentTest.executor": "Run",
     "JUnit.PaimentTest.getHireDate.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -158,7 +159,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789136223453</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="task_2: Add PaimentTest task">
+      <option name="closed" value="true" />
+      <created>1789138820571</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1789138820571</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -171,6 +180,7 @@
     <MESSAGE value="task_1: Fix Javadoc comments" />
     <MESSAGE value="task_1: Add author and version" />
     <MESSAGE value="task_1: Add description to Javadoc" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_1: Add description to Javadoc" />
+    <MESSAGE value="task_2: Add PaimentTest task" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_2: Add PaimentTest task" />
   </component>
 </project>
