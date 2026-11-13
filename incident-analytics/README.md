@@ -26,6 +26,7 @@ Install the following tools before building:
 
 ## Project layout
 
+```
 incident-analytics/
 ├── CMakeLists.txt # Root build script (Conan + subprojects)
 ├── conanfile.txt # Third-party dependencies
@@ -36,7 +37,7 @@ incident-analytics/
 │ ├── ui/ # Qt Widgets UI (dashboard, filters, main window)
 │ └── app/ # main.cpp — application entry point
 └── tests/ # Google Test suites
-
+```
 
 ## Build instructions
 
