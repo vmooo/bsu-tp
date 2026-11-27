@@ -7,10 +7,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_2: Add PaimentTest task">
-      <change afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentCollectionTest.java" afterDir="false" />
+    <list default="true" id="c5a2d2ab-896c-4c4c-b8dd-08fd3d0761d5" name="Changes" comment="task_2: Write tests">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_5/src/test/java/unitTests/PaimentTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,8 +18,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="JUnit5 Test Class" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -52,24 +50,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "JUnit.PaimentCollectionTest.executor": "Run",
-    "JUnit.PaimentTest.executor": "Run",
-    "JUnit.PaimentTest.getHireDate.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "/Users/miholapivan/Documents/projects/java/bsu-tp/Task_5/src/main/java/org/example/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PaimentCollectionTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PaimentTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PaimentTest.getHireDate.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/Users/miholapivan/Documents/projects/java/bsu-tp/Task_5/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
@@ -167,7 +165,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789138820571</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="task_2: Write tests">
+      <option name="closed" value="true" />
+      <created>1789732538501</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1789732538501</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -181,6 +187,7 @@
     <MESSAGE value="task_1: Add author and version" />
     <MESSAGE value="task_1: Add description to Javadoc" />
     <MESSAGE value="task_2: Add PaimentTest task" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_2: Add PaimentTest task" />
+    <MESSAGE value="task_2: Write tests" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_2: Write tests" />
   </component>
 </project>

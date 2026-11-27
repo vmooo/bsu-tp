@@ -11,18 +11,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 # ── Conan 2 integration ────────────────────────────────────────────────────
-# `conan install` generates conan_toolchain.cmake and *-config.cmake files
-# inside the build output folder (see README for the exact command).
-list(APPEND CMAKE_PREFIX_PATH "${CMAKE_BINARY_DIR}")
-include(${CMAKE_BINARY_DIR}/conan_toolchain.cmake OPTIONAL RESULT_VARIABLE _conan_toolchain)
-
-if(NOT _conan_toolchain)
-    message(FATAL_ERROR
-        "conan_toolchain.cmake was not found. Run:\n"
-        "  conan install . --output-folder=build --build=missing\n"
-        "  cmake -B build -S . -DCMAKE_BUILD_TYPE=Release"
-    )
-endif()
+list(APPEND CMAKE_PREFIX_PATH "${CMAKE_BINARY_DIR}" "${CMAKE_BINARY_DIR}/generators")
 
 # ── Qt code generation (moc, uic, rcc) ────────────────────────────────────
 set(CMAKE_AUTOMOC ON)
@@ -39,12 +28,19 @@ include(FetchContent)
 FetchContent_Declare(
     KDReports
     GIT_REPOSITORY https://github.com/KDAB/KDReports.git
-    GIT_TAG        v2.3.0
+    GIT_TAG        kdreports-2.3.0
     GIT_SHALLOW    TRUE
 )
+set(KDReports_QT6            ON  CACHE BOOL "" FORCE)
+set(QT_DEFAULT_MAJOR_VERSION 6   CACHE STRING "" FORCE)
 set(KDREPORTS_BUILD_TESTS    OFF CACHE BOOL "" FORCE)
 set(KDREPORTS_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(KDReports)
+
+if(TARGET kdreports AND NOT TARGET KDReports::KDReports)
+    add_library(KDReports::KDReports ALIAS kdreports)
+endif()
+
 
 # ── Subdirectories ────────────────────────────────────────────────────────
 add_subdirectory(src/core)
