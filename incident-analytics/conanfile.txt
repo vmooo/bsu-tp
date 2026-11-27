@@ -6,12 +6,12 @@ gtest/1.15.0
 
 [options]
 qt/*:shared=True
+qt/*:with_pq=True
 qt/*:qtcharts=True
 qt/*:qtdeclarative=False
 qt/*:qttools=False
-qt/*:qtwayland=False
 qt/*:qtdatavis3d=False
-qt/*:opengl=desktop
+libpq/*:shared=True
 
 [generators]
 CMakeDeps
