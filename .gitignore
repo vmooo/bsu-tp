@@ -22,3 +22,12 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+.vscode/settings.json
+Task_5/.DS_Store
+Task_5/src/.DS_Store
+Task_5/src/main/.DS_Store
+.DS_Store
+.gitignore
+.idea/workspace.xml
+Task_5/src/main/java/.DS_Store
+.gitignore
